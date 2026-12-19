@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Artemis</string>
+    <string name="module_description">Open-source virtual camera with interactive pan, zoom, and free rotation (LSPosed)</string>
+
+    <!-- Navigation & Status -->
+    <string name="tab_studio">Studio</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_settings">Settings</string>
+    <string name="status_lsposed_ready">LSPosed ready</string>
+    <string name="status_lsposed_inactive">LSPosed inactive</string>
+    <string name="status_paused">Paused</string>
+    <string name="cd_floating_controller">Floating controller</string>
+
+    <!-- Aspect Ratios -->
+    <string name="aspect_original">Original</string>
+    <string name="aspect_camera_frame">Camera frame</string>
+
+    <!-- Studio Preview & Actions -->
+    <string name="preview_empty_title">Tap to choose photo or video</string>
+    <string name="preview_empty_subtitle">Drag to pan • Pinch to zoom • Twist to rotate</string>
+    <string name="badge_mp4">MP4</string>
+    <string name="badge_mirror_short">M</string>
+    <string name="action_select_media">Select media</string>
+    <string name="action_change_media">Change media</string>
+    <string name="cd_rotate_90">Rotate 90°</string>
+    <string name="cd_mirror">Mirror</string>
+    <string name="cd_reset_framing">Reset framing</string>
+
+    <!-- Video Playback -->
+    <string name="video_play">Play</string>
+    <string name="video_pause">Pause</string>
+    <string name="video_restart">Restart</string>
+    <string name="video_loop">Loop</string>
+    <string name="video_freeze">Freeze</string>
+    <string name="cd_seek_back_5s">Seek back 5 seconds</string>
+    <string name="cd_seek_forward_5s">Seek forward 5 seconds</string>
+
+    <!-- Playlist -->
+    <string name="section_playlist">Playlist (%1$d)</string>
+    <string name="playlist_empty_hint">Tap the + icon on any media above to queue it</string>
+    <string name="playlist_play">Play</string>
+    <string name="playlist_stop">Stop</string>
+    <string name="playlist_clear">Clear</string>
+    <string name="playlist_image_duration">%1$ds</string>
+    <string name="cd_add_to_playlist">Add to playlist</string>
+    <string name="cd_playlist_prev">Previous item</string>
+    <string name="cd_playlist_next">Next item</string>
+    <string name="cd_move_up">Move up</string>
+    <string name="cd_move_down">Move down</string>
+    <string name="cd_remove_playlist">Remove from playlist</string>
+    <string name="overlay_playlist_short">PL</string>
+
+    <!-- Framing Sliders -->
+    <string name="slider_zoom">Zoom</string>
+    <string name="slider_rotation">Rotation</string>
+    <string name="slider_horizontal">Horizontal</string>
+    <string name="slider_vertical">Vertical</string>
+
+    <!-- Library & Presets -->
+    <string name="section_quick_presets">Quick presets</string>
+    <string name="subtitle_synced_floating">Synced with floating panel</string>
+    <string name="preset_title">Preset %1$d</string>
+    <string name="preset_empty">Empty slot</string>
+    <string name="cd_save_preset">Save preset %1$d</string>
+    <string name="cd_clear_preset">Clear preset %1$d</string>
+    <string name="section_media_library">Media library (%1$d)</string>
+    <string name="subtitle_tap_switch_live">Tap to switch live</string>
+    <string name="action_add_media">Add</string>
+    <string name="cd_add_media">Add media</string>
+    <string name="cd_delete_media">Delete</string>
+
+    <!-- Settings -->
+    <string name="section_floating_overlay">Floating overlay</string>
+    <string name="setting_floating_controller">Floating controller</string>
+    <string name="setting_floating_desc_ready">Control pan, zoom, presets &amp; ON/OFF over camera apps</string>
+    <string name="setting_floating_desc_perm">Overlay permission required to draw over apps</string>
+    <string name="action_grant">Grant</string>
+
+    <string name="section_camera_output">Camera output</string>
+    <string name="label_target_lens">Target lens</string>
+    <string name="lens_all">All</string>
+    <string name="lens_back">Back</string>
+    <string name="lens_front">Front</string>
+    <string name="label_frame_rate">Frame rate</string>
+    <string name="fps_option">%1$d FPS</string>
+
+    <string name="section_lsposed_scope">LSPosed scope</string>
+    <string name="lsposed_active">Active</string>
+    <string name="lsposed_not_active">Not active</string>
+    <string name="lsposed_no_apps_title">No scoped apps detected</string>
+    <string name="lsposed_no_apps_desc">Enable Artemis in LSPosed Manager and select target camera apps.</string>
+    <string name="cd_launch_app">Launch %1$s</string>
+
+    <string name="section_app">App</string>
+    <string name="label_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_english">English</string>
+    <string name="lang_turkish">Türkçe</string>
+    <string name="setting_replay_tour_title">Welcome tour</string>
+    <string name="setting_replay_tour_desc">Show the quick setup guide again</string>
+    <string name="action_show">Show</string>
+
+    <!-- System, Keep-Alive, Boot & Diagnostics -->
+    <string name="section_system_background">System &amp; background</string>
+    <string name="setting_keepalive_title">Keep-Alive service</string>
+    <string name="setting_keepalive_desc">Keep Artemis active in the background for instant camera attach</string>
+    <string name="setting_boot_title">Start on boot</string>
+    <string name="setting_boot_desc">Automatically restore Keep-Alive service after device reboot</string>
+    <string name="setting_battery_title">Battery optimization</string>
+    <string name="setting_battery_unrestricted">Unrestricted (recommended)</string>
+    <string name="setting_battery_restricted">Allow background running without battery limits</string>
+    <string name="action_allow">Allow</string>
+    <string name="badge_unrestricted">OK</string>
+
+    <string name="setting_diagnostics_title">Local diagnostics</string>
+    <string name="setting_diagnostics_desc">Export hook status, camera config &amp; recent logs as JSON</string>
+    <string name="action_export">Export</string>
+    <string name="diag_share_chooser">Share Artemis diagnostics</string>
+
+    <string name="keepalive_notif_channel_name">Core Keep-Alive</string>
+    <string name="keepalive_notif_channel_desc">Keeps Artemis ready in the background</string>
+    <string name="keepalive_notif_title">Artemis ready</string>
+    <string name="keepalive_notif_text">Core service is running for faster virtual camera startup</string>
+
+    <!-- Floating Overlay Service & Notification -->
+    <string name="overlay_notif_channel_name">Floating Camera Controls</string>
+    <string name="overlay_notif_channel_desc">Active while Artemis floating controls are displayed</string>
+    <string name="overlay_notif_title">Artemis controls active</string>
+    <string name="overlay_notif_text">Tap the floating bubble to frame the live feed</string>
+    <string name="overlay_notif_text_windows">Frame the live feed using the floating controls or touchpad</string>
+    <string name="overlay_action_stop">Stop</string>
+    <string name="overlay_bubble_label">VC</string>
+    <string name="overlay_state_on">ON</string>
+    <string name="overlay_state_off">OFF</string>
+    <string name="overlay_open_studio">Open Studio</string>
+    <string name="overlay_opacity_cd">Opacity %1$d%%</string>
+    <string name="overlay_hook_live">● %1$s</string>
+    <string name="overlay_hook_live_res">● %1$s · %2$s</string>
+    <string name="overlay_hook_reopen_hint">Stream not confirmed</string>
+    <string name="overlay_hook_lsposed_off">LSPosed inactive</string>
+    <string name="overlay_action_reopen">Open</string>
+    <string name="overlay_reopen_failed">Could not reopen the scoped app.</string>
+    <string name="overlay_expand_controls">Show floating controls</string>
+    <string name="overlay_collapse_controls">Minimize floating controls</string>
+    <string name="overlay_close_controls">Close floating controls</string>
+    <string name="overlay_controls_unavailable">Could not open the controls window.</string>
+    <string name="overlay_drag_window">Drag the title to move this window</string>
+    <string name="overlay_feed_enable">Turn the camera feed on</string>
+    <string name="overlay_feed_disable">Turn the camera feed off</string>
+    <string name="overlay_framing_value">%1$d%% · %2$d°</string>
+    <string name="overlay_section_framing">Framing</string>
+    <string name="overlay_section_playback">Playback</string>
+    <string name="overlay_zoom_out">Zoom out</string>
+    <string name="overlay_zoom_in">Zoom in</string>
+    <string name="overlay_pan_up">Pan up</string>
+    <string name="overlay_pan_down">Pan down</string>
+    <string name="overlay_pan_left">Pan left</string>
+    <string name="overlay_pan_right">Pan right</string>
+    <string name="overlay_preset_hint">Tap to use · Hold to save</string>
+    <string name="overlay_playback_speed">Playback speed: %1$s×</string>
+    <string name="overlay_touchpad_title">Touchpad</string>
+    <string name="overlay_touchpad_open">Open touchpad</string>
+    <string name="overlay_touchpad_close">Close touchpad</string>
+    <string name="overlay_touchpad_unavailable">Could not open the touchpad window.</string>
+    <string name="overlay_touchpad_hint">Drag to pan · Pinch to zoom</string>
+    <string name="overlay_touchpad_hint_twist">Drag to pan · Pinch to zoom · Twist to rotate</string>
+    <string name="overlay_touchpad_twist_on">Enable two-finger rotation</string>
+    <string name="overlay_touchpad_twist_off">Disable two-finger rotation</string>
+
+    <!-- Onboarding Tour -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_step_indicator">%1$d / %2$d</string>
+
+    <string name="onboarding_step1_title">Enable in LSPosed</string>
+    <string name="onboarding_step1_desc">Open LSPosed Manager, activate Artemis, and add your target camera or QR scanner apps to its scope.</string>
+
+    <string name="onboarding_step2_title">Direct Touch Framing</string>
+    <string name="onboarding_step2_desc">Pick any photo or MP4 video. Drag with one finger to pan, pinch to zoom, and twist with two fingers to rotate freely with 90° magnetic snap.</string>
+
+    <string name="onboarding_step3_title">Floating Panel &amp; Presets</string>
+    <string name="onboarding_step3_desc">Turn on the floating controller to adjust framing live over camera apps and switch between P1–P4 quick presets instantly.</string>
+    <string name="framing_apply">Apply</string>
+    <string name="framing_input_range">Range: %1$d to %2$d</string>
+    <string name="framing_lock">Lock %1$s</string>
+    <string name="framing_unlock">Unlock %1$s</string>
+    <string name="video_preview_audio">Preview sound</string>
+    <string name="media_import_error">Could not import this media file.</string>
+    <string name="usb_live_title">PC Live Stream</string>
+    <string name="usb_live_connected">USB stream connected</string>
+    <string name="usb_live_waiting">Waiting for PC over USB</string>
+    <string name="usb_lens_title">Hybrid camera (front + rear)</string>
+    <string name="usb_lens_help">Send one phone lens to your PC while a camera app uses the other lens to show the returned feed. Useful when processing video on the PC and sending it back to the same phone. Select the opposite lens below and in the camera app. This does not switch lenses automatically; your device must support both at once.</string>
+    <string name="section_experimental">Experimental features</string>
+    <string name="usb_lens_choice">Target app lens</string>
+    <string name="usb_lens_done">Done</string>
+    <string name="usb_help_label">PC Live Stream help</string>
+    <string name="usb_help_body">Send video from your PC to Artemis over USB. Use it to preview a desktop window, an OBS scene, or a PC-processed video feed in Studio and supported camera apps. It does not carry audio.</string>
+    <string name="usb_help_guide">GitHub guide</string>
+    <string name="usb_help_guide_file">PC_LIVE_STREAM.md</string>
+    <string name="usb_help_browser_error">No browser is available to open the guide.</string>
+
+    <string name="update_title">Updates</string>
+    <string name="update_installed">Installed version: %1$s</string>
+    <string name="update_automatic">Automatically check at startup</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking GitHub…</string>
+    <string name="update_current">Artemis is up to date.</string>
+    <string name="update_error">Could not check GitHub. Check your connection and try again.</string>
+    <string name="update_available">Update available: %1$s</string>
+    <string name="update_prompt_body">Open GitHub Releases to see what changed and download the signed APK.</string>
+    <string name="update_open_github">Open GitHub</string>
+    <string name="update_later">Later</string>
+</resources>

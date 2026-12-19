@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenVCam</string>
+    <string name="module_description">Etkileşimli kaydırma, yakınlaştırma ve serbest döndürme destekli açık kaynak sanal kamera (LSPosed)</string>
+
+    <!-- Navigation & Status -->
+    <string name="tab_studio">Stüdyo</string>
+    <string name="tab_library">Kütüphane</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="status_lsposed_ready">LSPosed hazır</string>
+    <string name="status_lsposed_inactive">LSPosed etkin değil</string>
+    <string name="status_paused">Duraklatıldı</string>
+    <string name="cd_floating_controller">Yüzen kumanda</string>
+
+    <!-- Aspect Ratios -->
+    <string name="aspect_original">Orijinal</string>
+    <string name="aspect_camera_frame">Kamera karesi</string>
+
+    <!-- Studio Preview & Actions -->
+    <string name="preview_empty_title">Fotoğraf veya video seçmek için dokun</string>
+    <string name="preview_empty_subtitle">Sürükle: kaydır • İki parmak: yakınlaştır ve döndür</string>
+    <string name="badge_mp4">MP4</string>
+    <string name="badge_mirror_short">A</string>
+    <string name="action_select_media">Medya seç</string>
+    <string name="action_change_media">Medya değiştir</string>
+    <string name="cd_rotate_90">90° döndür</string>
+    <string name="cd_mirror">Ayna</string>
+    <string name="cd_reset_framing">Kadrajı sıfırla</string>
+
+    <!-- Video Playback -->
+    <string name="video_play">Oynat</string>
+    <string name="video_pause">Duraklat</string>
+    <string name="video_restart">Başa sar</string>
+    <string name="video_loop">Döngü</string>
+    <string name="video_freeze">Dondur</string>
+    <string name="cd_seek_back_5s">5 saniye geri sar</string>
+    <string name="cd_seek_forward_5s">5 saniye ileri sar</string>
+
+    <!-- Playlist -->
+    <string name="section_playlist">Oynatma listesi (%1$d)</string>
+    <string name="playlist_empty_hint">Sıraya eklemek için yukarıdaki medyalardaki + simgesine dokun</string>
+    <string name="playlist_play">Başlat</string>
+    <string name="playlist_stop">Durdur</string>
+    <string name="playlist_clear">Temizle</string>
+    <string name="playlist_image_duration">%1$dsn</string>
+    <string name="cd_add_to_playlist">Oynatma listesine ekle</string>
+    <string name="cd_playlist_prev">Önceki öğe</string>
+    <string name="cd_playlist_next">Sonraki öğe</string>
+    <string name="cd_move_up">Yukarı taşı</string>
+    <string name="cd_move_down">Aşağı taşı</string>
+    <string name="cd_remove_playlist">Listeden çıkar</string>
+    <string name="overlay_playlist_short">LİSTE</string>
+
+    <!-- Framing Sliders -->
+    <string name="slider_zoom">Yakınlaştırma</string>
+    <string name="slider_rotation">Döndürme</string>
+    <string name="slider_horizontal">Yatay</string>
+    <string name="slider_vertical">Dikey</string>
+
+    <!-- Library & Presets -->
+    <string name="section_quick_presets">Hızlı ön ayarlar</string>
+    <string name="subtitle_synced_floating">Yüzen panel ile senkron</string>
+    <string name="preset_title">Ön ayar %1$d</string>
+    <string name="preset_empty">Boş yuva</string>
+    <string name="cd_save_preset">Ön ayar %1$d kaydet</string>
+    <string name="cd_clear_preset">Ön ayar %1$d temizle</string>
+    <string name="section_media_library">Medya kütüphanesi (%1$d)</string>
+    <string name="subtitle_tap_switch_live">Canlı geçmek için dokun</string>
+    <string name="action_add_media">Ekle</string>
+    <string name="cd_add_media">Medya ekle</string>
+    <string name="cd_delete_media">Sil</string>
+
+    <!-- Settings -->
+    <string name="section_floating_overlay">Yüzen kontrol paneli</string>
+    <string name="setting_floating_controller">Yüzen kumanda</string>
+    <string name="setting_floating_desc_ready">Kamera uygulamaları üzerinde kaydır, yakınlaştır, ön ayar ve AÇ/KAPA</string>
+    <string name="setting_floating_desc_perm">Diğer uygulamaların üzerinde çizim izni gerekli</string>
+    <string name="action_grant">İzin ver</string>
+
+    <string name="section_camera_output">Kamera çıktısı</string>
+    <string name="label_target_lens">Hedef lens</string>
+    <string name="lens_all">Tümü</string>
+    <string name="lens_back">Arka</string>
+    <string name="lens_front">Ön</string>
+    <string name="label_frame_rate">Kare hızı</string>
+    <string name="fps_option">%1$d FPS</string>
+
+    <string name="section_lsposed_scope">LSPosed kapsamı</string>
+    <string name="lsposed_active">Etkin</string>
+    <string name="lsposed_not_active">Etkin değil</string>
+    <string name="lsposed_no_apps_title">Kapsamda uygulama bulunamadı</string>
+    <string name="lsposed_no_apps_desc">LSPosed Manager içinde OpenVCam modülünü etkinleştirip hedef kamera uygulamalarını seçin.</string>
+    <string name="cd_launch_app">%1$s uygulamasını aç</string>
+
+    <string name="section_app">Uygulama</string>
+    <string name="label_language">Dil</string>
+    <string name="lang_system">Sistem</string>
+    <string name="lang_english">English</string>
+    <string name="lang_turkish">Türkçe</string>
+    <string name="setting_replay_tour_title">Başlangıç turu</string>
+    <string name="setting_replay_tour_desc">Hızlı kurulum rehberini tekrar göster</string>
+    <string name="action_show">Göster</string>
+
+    <!-- System, Keep-Alive, Boot & Diagnostics -->
+    <string name="section_system_background">Sistem ve arka plan</string>
+    <string name="setting_keepalive_title">Keep-Alive servisi</string>
+    <string name="setting_keepalive_desc">Anında kamera bağlantısı için OpenVCam\'i arka planda hazır tut</string>
+    <string name="setting_boot_title">Açılışta otomatik başlat</string>
+    <string name="setting_boot_desc">Cihaz yeniden başladığında Keep-Alive servisini otomatik aç</string>
+    <string name="setting_battery_title">Pil optimizasyonu</string>
+    <string name="setting_battery_unrestricted">Kısıtlamasız (önerilen)</string>
+    <string name="setting_battery_restricted">Arka planda kesintisiz çalışmak için pil kısıtlamasını kaldır</string>
+    <string name="action_allow">İzin ver</string>
+    <string name="badge_unrestricted">Tamam</string>
+
+    <string name="setting_diagnostics_title">Yerel tanılama</string>
+    <string name="setting_diagnostics_desc">Hook durumu, kamera ayarları ve son logları JSON olarak dışa aktar</string>
+    <string name="action_export">Dışa aktar</string>
+    <string name="diag_share_chooser">OpenVCam tanılama raporunu paylaş</string>
+
+    <string name="keepalive_notif_channel_name">Çekirdek Keep-Alive</string>
+    <string name="keepalive_notif_channel_desc">OpenVCam\'i arka planda hazır tutar</string>
+    <string name="keepalive_notif_title">OpenVCam hazır</string>
+    <string name="keepalive_notif_text">Hızlı sanal kamera bağlantısı için çekirdek servis çalışıyor</string>
+
+    <!-- Floating Overlay Service & Notification -->
+    <string name="overlay_notif_channel_name">Yüzen Kamera Kontrolleri</string>
+    <string name="overlay_notif_channel_desc">OpenVCam yüzen kontrol paneli açıkken gösterilir</string>
+    <string name="overlay_notif_title">OpenVCam kontrolleri aktif</string>
+    <string name="overlay_notif_text">Canlı yayını ayarlamak için yüzen balona dokunun</string>
+    <string name="overlay_notif_text_windows">Yüzen kontroller veya dokunmatik alanla canlı kadrajı ayarlayın</string>
+    <string name="overlay_action_stop">Durdur</string>
+    <string name="overlay_bubble_label">VC</string>
+    <string name="overlay_state_on">AÇIK</string>
+    <string name="overlay_state_off">KAPALI</string>
+    <string name="overlay_open_studio">Stüdyoyu Aç</string>
+    <string name="overlay_opacity_cd">Saydamlık %%%1$d</string>
+    <string name="overlay_hook_live">● %1$s</string>
+    <string name="overlay_hook_live_res">● %1$s · %2$s</string>
+    <string name="overlay_hook_reopen_hint">Akış doğrulanmadı</string>
+    <string name="overlay_hook_lsposed_off">LSPosed etkin değil</string>
+    <string name="overlay_action_reopen">Aç</string>
+    <string name="overlay_reopen_failed">Kapsamdaki uygulama yeniden açılamadı.</string>
+    <string name="overlay_expand_controls">Yüzen kontrolleri göster</string>
+    <string name="overlay_collapse_controls">Yüzen kontrolleri küçült</string>
+    <string name="overlay_close_controls">Yüzen kontrolleri kapat</string>
+    <string name="overlay_controls_unavailable">Kontrol penceresi açılamadı.</string>
+    <string name="overlay_drag_window">Pencereyi taşımak için başlığı sürükleyin</string>
+    <string name="overlay_feed_enable">Kamera akışını aç</string>
+    <string name="overlay_feed_disable">Kamera akışını kapat</string>
+    <string name="overlay_framing_value">%%%1$d · %2$d°</string>
+    <string name="overlay_section_framing">Kadraj</string>
+    <string name="overlay_section_playback">Oynatma</string>
+    <string name="overlay_zoom_out">Uzaklaştır</string>
+    <string name="overlay_zoom_in">Yakınlaştır</string>
+    <string name="overlay_pan_up">Yukarı kaydır</string>
+    <string name="overlay_pan_down">Aşağı kaydır</string>
+    <string name="overlay_pan_left">Sola kaydır</string>
+    <string name="overlay_pan_right">Sağa kaydır</string>
+    <string name="overlay_preset_hint">Kullanmak için dokun · Kaydetmek için basılı tut</string>
+    <string name="overlay_playback_speed">Oynatma hızı: %1$s×</string>
+    <string name="overlay_touchpad_title">Dokunmatik alan</string>
+    <string name="overlay_touchpad_open">Dokunmatik alanı aç</string>
+    <string name="overlay_touchpad_close">Dokunmatik alanı kapat</string>
+    <string name="overlay_touchpad_unavailable">Dokunmatik alan penceresi açılamadı.</string>
+    <string name="overlay_touchpad_hint">Sürükleyerek kaydır · İki parmakla yakınlaştır</string>
+    <string name="overlay_touchpad_hint_twist">Sürükleyerek kaydır · İki parmakla yakınlaştır veya döndür</string>
+    <string name="overlay_touchpad_twist_on">İki parmakla döndürmeyi aç</string>
+    <string name="overlay_touchpad_twist_off">İki parmakla döndürmeyi kapat</string>
+
+    <!-- Onboarding Tour -->
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_get_started">Başla</string>
+    <string name="onboarding_step_indicator">%1$d / %2$d</string>
+
+    <string name="onboarding_step1_title">LSPosed Üzerinden Etkinleştir</string>
+    <string name="onboarding_step1_desc">LSPosed Manager uygulamasını açın, OpenVCam modülünü etkinleştirin ve hedef kamera veya QR uygulamalarını kapsama (scope) ekleyin.</string>
+
+    <string name="onboarding_step2_title">Doğrudan Dokunmatik Kadraj</string>
+    <string name="onboarding_step2_desc">Fotoğraf veya MP4 video seçin. Tek parmakla kaydırın, iki parmakla yakınlaştırın ve 90° mıknatıslanma desteğiyle serbestçe döndürün.</string>
+
+    <string name="onboarding_step3_title">Yüzen Panel ve Ön Ayarlar</string>
+    <string name="onboarding_step3_desc">Kamera uygulamalarının üzerinde çalışan yüzen kumandayı açarak canlı ayar yapın ve P1–P4 hızlı ön ayarları arasında anında geçin.</string>
+    <string name="framing_apply">Uygula</string>
+    <string name="framing_input_range">Aralık: %1$d – %2$d</string>
+    <string name="framing_lock">%1$s değerini kilitle</string>
+    <string name="framing_unlock">%1$s kilidini aç</string>
+    <string name="video_preview_audio">Önizleme sesi</string>
+    <string name="media_import_error">Bu medya dosyası içe aktarılamadı.</string>
+    <string name="usb_live_title">PC Canlı Akış</string>
+    <string name="usb_live_connected">USB akışı bağlı</string>
+    <string name="usb_live_waiting">USB üzerinden PC bekleniyor</string>
+    <string name="usb_lens_title">Hibrit kamera (ön + arka)</string>
+    <string name="usb_lens_help">Telefonun bir lensini PC’ye gönderirken dönen görüntüyü diğer lens üzerinden kamera uygulamasında gösterir. Videoyu PC’de işleyip aynı telefona döndürmek için kullanılır. Burada ve kamera uygulamasında PC’ye gönderdiğin lensin tersini seç. Lensler otomatik değişmez; cihaz iki lensi aynı anda desteklemelidir.</string>
+    <string name="section_experimental">Deneysel özellikler</string>
+    <string name="usb_lens_choice">Hedef uygulamanın lensi</string>
+    <string name="usb_lens_done">Tamam</string>
+    <string name="usb_help_label">PC Canlı Akış yardımı</string>
+    <string name="usb_help_body">PC’den USB ile OpenVCam’e canlı görüntü gönderir. Bir bilgisayar penceresini, OBS sahnesini veya PC’de işlenen görüntüyü Stüdyo’da ve desteklenen kamera uygulamalarında göstermek için kullan. Ses aktarmaz.</string>
+    <string name="usb_help_guide">GitHub kılavuzu</string>
+    <string name="usb_help_guide_file">PC_LIVE_STREAM_TR.md</string>
+    <string name="usb_help_browser_error">Kılavuzu açacak tarayıcı bulunamadı.</string>
+
+    <string name="update_title">Güncellemeler</string>
+    <string name="update_installed">Kurulu sürüm: %1$s</string>
+    <string name="update_automatic">Açılışta otomatik kontrol et</string>
+    <string name="update_check">Güncellemeleri kontrol et</string>
+    <string name="update_checking">GitHub kontrol ediliyor…</string>
+    <string name="update_current">OpenVCam güncel.</string>
+    <string name="update_error">GitHub kontrol edilemedi. Bağlantını kontrol edip tekrar dene.</string>
+    <string name="update_available">Güncelleme var: %1$s</string>
+    <string name="update_prompt_body">Değişiklikleri görmek ve imzalı APK’yı indirmek için GitHub sürüm sayfasını aç.</string>
+    <string name="update_open_github">GitHub’ı aç</string>
+    <string name="update_later">Daha sonra</string>
+</resources>

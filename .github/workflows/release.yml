@@ -1,0 +1,94 @@
+name: Build and publish APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: ''
+      - name: Install Android SDK tools
+        run: sdkmanager 'platforms;android-34' 'build-tools;34.0.0'
+      - name: Build and verify signed APK
+        env:
+          KEYSTORE_BASE64: ${{ secrets.OPENVCAM_RELEASE_KEYSTORE_BASE64 }}
+          OPENVCAM_RELEASE_PASSWORD: ${{ secrets.OPENVCAM_RELEASE_PASSWORD }}
+        shell: bash
+        run: |
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          test -n "$KEYSTORE_BASE64" && test -n "$OPENVCAM_RELEASE_PASSWORD"
+          umask 077
+          export OPENVCAM_RELEASE_KEYSTORE="$RUNNER_TEMP/openvcam-release.p12"
+          trap 'rm -f "$OPENVCAM_RELEASE_KEYSTORE"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$OPENVCAM_RELEASE_KEYSTORE"
+          unset KEYSTORE_BASE64
+          ./gradlew assembleRelease --no-daemon --max-workers=2
+          mkdir dist
+          apk="Open-Vcam-${GITHUB_REF_NAME}.apk"
+          cp app/build/outputs/apk/release/app-release.apk "dist/$apk"
+          "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --verbose --print-certs "dist/$apk"
+          (cd dist && sha256sum "$apk" > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: open-vcam-release
+          path: dist/
+          if-no-files-found: error
+  publish:
+    runs-on: ubuntu-24.04
+    needs: build
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: open-vcam-release
+          path: dist
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+          {
+            echo '## Türkçe'
+            echo '- Açılışta isteğe bağlı güncelleme kontrolü ve Ayarlar’dan manuel kontrol; APK indirmek için GitHub açılır.'
+            echo
+            echo 'GitHub Actions ile bu etiketten üretilen imzalı Android APK. Kurulum ve uyumluluk için README’ye bakın. MP4 sesini Stüdyo’da önizleyebilirsiniz; hedef uygulamaya mikrofon sesi aktarılmaz.'
+            echo
+            echo '## English'
+            echo '- Optional startup update checks and a manual check in Settings; downloads go through GitHub Releases.'
+            echo
+            echo 'Signed Android APK built from this tag by GitHub Actions. See the README for setup and compatibility. Studio previews MP4 audio; microphone routing to target apps is not supported.'
+            echo
+            echo '## SHA-256'
+            echo '```text'
+            cat dist/SHA256SUMS.txt
+            echo '```'
+            echo
+            echo 'Verify / Doğrula: `sha256sum -c SHA256SUMS.txt`'
+            echo
+            echo "[Build log / Derleme kaydı](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"
+          } > "$RUNNER_TEMP/release-notes.md"
+          gh release create "$GITHUB_REF_NAME" "dist/Open-Vcam-${GITHUB_REF_NAME}.apk" dist/SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --title "Open-Vcam ${GITHUB_REF_NAME}" \
+            --notes-file "$RUNNER_TEMP/release-notes.md"
